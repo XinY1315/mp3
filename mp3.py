@@ -1,23 +1,33 @@
 import mp3
 supa_jellyous = open("./supajellyous.mp3", encoding = "utf8")
-data = mp3.load(supa_jellyous)
-print(data)
+heartpt6 = open("./heartpt6.mp3", encoding = "utf8")
+tian_tian = open(".tian_tian.mp3", encoding = "utf8")
+song1 = mp3.load(supa_jellyous)
+song2 = mp3.load(heartpt6)
+song3 = mp3.load(tian_tian)
+print()
 
 import pygame
 from pygame import mixer
 
+playlist
 def music():
     x = input("What song do you want to hear? Choose from 1-3")
     if x == "supa jellyous":
         pygame.mixer.music.load("supa_jellyous.mp3")
-        pygame.mixer.music.play("supa_jellyous")
-    if x == "supa_jellyous.mp3":
-        pygame.mixer.music.load("supa_jellyous")
-        pygame.mixer.music.play("supa_jellyous")
+        pygame.mixer.music.play("supa_jellyous.mp3")
     else:
-        if x == "heart.6.mp3":
-
-
+        if x == "heart.6":
+            pygame.mixer.music.load("heartpt.6.mp3")
+            pygame.mixer.music.play("heartpt.6.mp3")
+    play(loops = 0, start = 0.0, fade_ms = 0)
+    
+def functions():
+    for song in range():
+        y = input("What would you like to do?")
+        if y == "pause" or "stop":
+            pygame.mixer.music.pause("")
+        if y == "":
 
 
 
@@ -26,8 +36,8 @@ def music():
 # window = tk.Tk()
 # window.geometry("300x200")
 
-# tk.Label(window, text="Top", bg="lightblue").pack(fill="x")
-# tk.Label(window, text="Middle", bg="lightgreen").pack(fill="both", expand=True)
+# tk.Label(window, text="Top", bg="lightpurple").pack(fill="x")
+# tk.Label(window, text="Middle", bg="lightblue").pack(fill="both", expand=True)
 # tk.Label(window, text="Bottom", bg="lightpink").pack(fill="x")
 
 # window.mainloop()
