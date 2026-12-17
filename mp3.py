@@ -13,33 +13,29 @@ from pygame import mixer
 playlist = [
     {
         "name" : "Jellyous",
-        "length" : 2:43,
-        "album cover" : ""
+        "album cover" : jellyous.webp
     },
     {
-        "name" : "Heart pt.6",
-        "length" : 4:52,
-        "album cover"
-    
+        "name" : ""
+        "album cover" : ""
+
     }
 ]
+
 def music():
+    enumerate
     x = input("What song do you want to hear? Choose from 1-3")
-    if x == "supa jellyous":
-        pygame.mixer.music.load("supa_jellyous.mp3")
-        pygame.mixer.music.play("supa_jellyous.mp3")
-    else:
-        if x == "heart.6":
-            pygame.mixer.music.load("heartpt.6.mp3")
-            pygame.mixer.music.play("heartpt.6.mp3")
-    play(loops = 0, start = 0.0, fade_ms = 0)
+    pygame.mixer.music[playlist]["name"][x]
+    pygame.mixer.music.load()
+    pygame.mixer.music.set_volume()
+    pygame.mixer.music.play([playlist]["name"][x])
     
 def functions():
     for song in range():
         y = input("What would you like to do?")
         if y == "pause" or "stop":
             pygame.mixer.music.pause("")
-        if y == "":
+        if y == "volume":
 
 
 import tkinter as tk
